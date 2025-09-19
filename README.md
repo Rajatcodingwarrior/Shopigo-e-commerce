@@ -1,1 +1,0 @@
-# Shopigo-e-commerce
